@@ -12,7 +12,7 @@ Electrical-Engineering-Project/
 │   ├── Models/
 │   ├── Images/
 │   └── Results/
-├── 02-Project-Name/
+├── 3MW-Grid-Connected-Solar-PV-System/
 │   ├── README.md
 │   ├── Models/
 │   ├── Images/
@@ -30,7 +30,7 @@ Electrical-Engineering-Project/
 | # | Project | Description | Status |
 |---|---|---|---|
 | 01 | [Solar PV Boost Converter & Inverter](./01-Solar-PV-Boost-Converter-Inverter/) | MATLAB/Simulink models for a solar PV system, including versions with and without an LC filter. | In progress |
-| 02 | [Project 02](./02-Project-Name/) | Project details will be added. | Planned |
+| 02 | [3 MW Grid-Connected Solar PV System](./3MW-Grid-Connected-Solar-PV-System/) | MATLAB/Simulink model of a PV array, MPPT-controlled boost converter, three-phase inverter, and grid interface. | Documented |
 | 03 | [Project 03](./03-Project-Name/) | Project details will be added. | Planned |
 
 ## 🧰 Tools & Technologies
